@@ -1,0 +1,11 @@
+
+services:
+  energy-forecast:
+    build: .
+    container_name: energy_forecast_pipeline
+    volumes:
+      - ./results:/app/results
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    restart: "no"

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+wandb/
+logs/
+results/
+
+data/processed/
+data/raw/*.zip
+
+.DS_Store
+data/raw/
